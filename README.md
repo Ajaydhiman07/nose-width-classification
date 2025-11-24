@@ -23,13 +23,7 @@ Facial landmarks are extracted using **MediaPipe FaceMesh**, and the output imag
 pip install opencv-python mediapipe
 ```
 
-Or install using:
 
-```bash
-pip install -r requirements.txt
-```
-
----
 
 ## 🚀 How to Run (Single Image Example)
 
